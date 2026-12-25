@@ -4,9 +4,9 @@
 
 > เอกสารหลักสูตรฉบับปรับปรุงใหม่สำหรับ repository `PhuminDecOKnoi/TypeScript-for-Beginner` ใช้เป็น GitHub course outline, teaching notes, workshop guide, onboarding material และเอกสารอ้างอิงภายในทีมได้
 
-![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-blue)
-![React](https://img.shields.io/badge/React-19.2.8-61dafb)
-![Vite](https://img.shields.io/badge/Vite-8.1.5-646cff)
+![TypeScript](https://img.shields.io/badge/TypeScript-7.1.2-blue)
+![React](https://img.shields.io/badge/React-19.3.1-61dafb)
+![Vite](https://img.shields.io/badge/Vite-8.4.6-646cff)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-green)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
@@ -17,15 +17,15 @@
 | Field | Value |
 |---|---|
 | Course Title | `TypeScript Course for Beginner` |
-| Course Version | `v2.1.0-ts7.0-beginner-2026.07.26` |
-| Documentation Reference | `v2.1.0-ref-2026.07.26` |
-| TypeScript | `7.0.2` |
-| React / React DOM | `19.2.8` |
-| Vite | `8.1.5` |
-| React Plugin | `@vitejs/plugin-react 6.0.3` |
-| Runtime Validation | `Zod 4.4.3` |
-| Testing | `Vitest 4.1.10 / React Testing Library 16.3.2` |
-| Runtime | `Node.js 22+` |
+| Course Version | `v2.2.0-ts7.1-beginner-2026.12.25` |
+| Documentation Reference | `v2.2.0-ref-2026.12.25` |
+| TypeScript | `7.1.2` |
+| React / React DOM | `19.3.1` |
+| Vite | `8.4.6` |
+| React Plugin | `@vitejs/plugin-react 6.4.0` |
+| Runtime Validation | `Zod 4.6.7` |
+| Testing | `Vitest 5.1.2 / React Testing Library 16.3.3` |
+| Runtime | `Node.js 24.15+` |
 | License | `MIT License` |
 | Naming Standard | `lowercase-kebab-case` for files, folders and package names |
 
@@ -90,17 +90,17 @@
 
 | Category | Package | Version |
 |---|---|---:|
-| Language | `typescript` | `7.0.2` |
-| UI | `react` | `19.2.8` |
-| DOM renderer | `react-dom` | `19.2.8` |
-| Build tool | `vite` | `8.1.5` |
-| React build plugin | `@vitejs/plugin-react` | `6.0.3` |
-| Runtime validation | `zod` | `4.4.3` |
-| Lint | `eslint` | `10.7.0` |
-| TypeScript lint | `typescript-eslint` | `8.65.0` |
-| Formatter | `prettier` | `3.9.6` |
-| Test runner | `vitest` | `4.1.10` |
-| React testing | `@testing-library/react` | `16.3.2` |
+| Language | `typescript` | `7.1.2` |
+| UI | `react` | `19.3.1` |
+| DOM renderer | `react-dom` | `19.3.1` |
+| Build tool | `vite` | `8.4.6` |
+| React build plugin | `@vitejs/plugin-react` | `6.4.0` |
+| Runtime validation | `zod` | `4.6.7` |
+| Lint | `eslint` | `10.17.0` |
+| TypeScript lint | `typescript-eslint` | `8.77.0` |
+| Formatter | `prettier` | `3.10.3` |
+| Test runner | `vitest` | `5.1.2` |
+| React testing | `@testing-library/react` | `16.3.3` |
 
 > TypeScript 7 ใช้ native compiler architecture ที่มุ่งเพิ่มประสิทธิภาพการตรวจชนิดข้อมูลและ build workflow อย่างมาก อย่างไรก็ตาม เครื่องมือที่ฝัง TypeScript compiler API โดยตรงอาจต้องตรวจ compatibility เพิ่มเติม
 
@@ -109,14 +109,14 @@
 ## ⚙️ การติดตั้งและใช้งาน
 
 ```bash
-npm install
+npm ci
 npx tsc --version
 npm run check
 npm run build
 npm start
 ```
 
-สำหรับ React + Vite project:
+สำหรับ React + Vite project (ใน companion repository เท่านั้น):
 
 ```bash
 npm run dev
@@ -147,6 +147,8 @@ npm run build
 ---
 
 # Module 1 — TypeScript 7 Foundation 🚀
+
+> **2026.12 review:** ตรวจ compiler ด้วย npx tsc --version; ใช้ ES2022 เพื่อไม่ผูก runtime กับ ES2026
 
 ## Learning Goal
 
@@ -182,6 +184,8 @@ console.log(getCourseIntro(courseName, totalHours))
 
 # Module 2 — Variables and Basic Types 🧩
 
+> **2026.12 review:** ใช้ inference กับ const และกำหนด type เมื่อเป็น public boundary; เปิด strict
+
 ## Key Concepts
 
 - `string`, `number`, `boolean`
@@ -215,6 +219,8 @@ console.log(profile, skills)
 
 # Module 3 — Functions and Generics ⚙️
 
+> **2026.12 review:** ใช้ generic รักษาความสัมพันธ์ input/output; ตรวจผลด้วย type check
+
 ## Key Concepts
 
 - typed parameters
@@ -241,6 +247,8 @@ console.log(firstItem(["TypeScript", "React", "API"]))
 ---
 
 # Module 4 — Objects, Interfaces and Classes 🧱
+
+> **2026.12 review:** ใช้ interface สำหรับ contract และ class เมื่อจำเป็น; เลี่ยงการ cast โดยไม่มี validation
 
 ## Key Concepts
 
@@ -287,6 +295,8 @@ console.log(employee.describe())
 
 # Module 5 — Union, Optional and Narrowing 🔍
 
+> **2026.12 review:** ใช้ discriminated union และตรวจ undefined ภายใต้ noUncheckedIndexedAccess
+
 ## Key Concepts
 
 - union types
@@ -322,6 +332,8 @@ function getStatusMessage<T>(state: RequestState<T>): string {
 
 # Module 6 — Arrays and Typed Data Processing 📚
 
+> **2026.12 review:** ใช้ readonly array ที่ boundary และตรวจ empty array ก่อนคำนวณ
+
 ## Key Concepts
 
 - typed arrays
@@ -353,6 +365,8 @@ console.log(pendingTasks, taskTitles)
 ---
 
 # Module 7 — Modules and Project Structure 🗂️
+
+> **2026.12 review:** ใช้ .js extension ใน relative import ของ NodeNext แม้ source เป็น .ts
 
 ## Recommended Structure
 
@@ -391,6 +405,8 @@ console.log(add(10, 5))
 
 # Module 8 — Async, API and Runtime Validation 🌐
 
+> **2026.12 review:** ใช้ unknown กับ JSON และตรวจ schema ก่อนคืนข้อมูล; ทดสอบ HTTP error
+
 ## Key Concepts
 
 - `async` / `await`
@@ -427,6 +443,8 @@ export async function getUser(id: number): Promise<User> {
 
 # Module 9 — React 19 with TypeScript ⚛️
 
+> **2026.12 review:** ใช้ React 19.3 function component และ typed props; ตัวอย่าง TSX อยู่ companion project
+
 ## Key Concepts
 
 - function components
@@ -460,6 +478,8 @@ export function UserCard({ name, role, children }: UserCardProps) {
 ---
 
 # Module 10 — Forms, Events and Refs 📝
+
+> **2026.12 review:** ใช้ ref ที่เริ่มจาก null และ event.currentTarget สำหรับ controlled input
 
 ## Key Concepts
 
@@ -501,6 +521,8 @@ export function SearchBox() {
 
 # Module 11 — AI-ready TypeScript 🤖
 
+> **2026.12 review:** AI ตัวอย่างเป็น mock หรือ provider contract เท่านั้น; ไม่ส่ง API key ไป browser
+
 ## Key Concepts
 
 - typed prompt request
@@ -539,6 +561,8 @@ export async function runAiWorkflow(
 
 # Module 12 — Mini Capstone: TypeScript Starter Dashboard 🏁
 
+> **2026.12 review:** รัน npm test เพื่อทดสอบ src/capstone.ts: validation, filter, summary; React UI อยู่ companion project
+
 ## Required Features
 
 - React 19 UI
@@ -571,9 +595,8 @@ src/
 ## 🧪 Quality Commands
 
 ```bash
-npm run format:check
+npm ci
 npm run check
-npm run lint
 npm test
 npm run build
 ```
@@ -620,8 +643,19 @@ npm run build
 | `v2.0.0-ts7.0-2026.07.26` | `2026-07-26` | Updated course baseline for TypeScript 7 and MIT License |
 | `v2.1.0-ts7.0-beginner-2026.07.26` | `2026-07-26` | Updated full beginner curriculum for TypeScript 7.0.2, React 19.2.8, Vite 8.1.5, API validation, AI workflow, testing and GitHub engineering practice |
 
+| `v2.2.0-ts7.1-beginner-2026.12.25` | `2026-12-25` | Version audit and regression coverage |
+
 ---
 
 ## ✅ Final Summary
 
 หลักสูตรฉบับนี้เป็นแนวทางเรียน TypeScript จากพื้นฐานไปสู่การพัฒนา application สมัยใหม่ โดยเชื่อม **TypeScript 7 + React 19 + API + runtime validation + AI workflow + testing + GitHub practice** ไว้ในเส้นทางเดียวกัน เหมาะสำหรับการเรียนด้วยตนเอง การอบรมภายใน และการสร้าง GitHub portfolio ที่มีมาตรฐานครับ
+
+
+## Version audit — 2026-12-25
+
+- TypeScript 7.1.2: native compiler; ES2026 target/lib available, but ES2022 retained for runtime compatibility. The redesigned programmatic API is not a drop-in replacement for the older compiler API.
+- Node.js 24 LTS (24.15+); use the committed lockfile with npm ci.
+- [TypeScript 7.1 release notes](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/).
+
+React/API/AI tooling and TSX examples are the companion track in [TypeScript-for-React-API-AI](https://github.com/PhuminDecOKnoi/TypeScript-for-React-API-AI), not dependencies or scripts of this starter. Run `npm test` for the local capstone regression checks.
