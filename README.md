@@ -2,13 +2,13 @@
 
 # TypeScript Course for Beginner
 
-> A beginner-friendly, GitHub-ready TypeScript course updated for **TypeScript 7.0**, with practical examples, modern project structure, strict typing, React/API/AI workflow preparation, and free-to-use learning content.
+> A beginner-friendly, GitHub-ready TypeScript course updated for **TypeScript 7.1**, with practical examples, modern project structure, strict typing, React/API/AI workflow preparation, and free-to-use learning content.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-7.0-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-7.1.2-blue)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-green)
 ![Focus](https://img.shields.io/badge/Focus-Frontend%20%7C%20React%20%7C%20API%20%7C%20AI-orange)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey)
-![Course Version](https://img.shields.io/badge/Course-v2.0.0--ts7.0-purple)
+![Course Version](https://img.shields.io/badge/Course-v2.2.0--ts7.1-purple)
 
 ---
 
@@ -17,22 +17,22 @@
 | Field | Value |
 |---|---|
 | Course Name | `TypeScript Course for Beginner` |
-| Course Version | `v2.0.0-ts7.0-2026.07.26` |
-| Recommended TypeScript | `TypeScript 7.0+` |
-| Compatibility Track | `TypeScript 6.0+ / 7.0+` |
+| Course Version | `v2.2.0-ts7.1-2026.12.25` |
+| Recommended TypeScript | `TypeScript 7.1+` |
+| Compatibility Track | `TypeScript 6.0.3 (lint compatibility) / 7.1.2 (compiler)` |
 | Runtime | `Node.js LTS` |
 | License | `MIT License` |
-| Status | `Updated for TypeScript 7.0` |
+| Status | `Updated for TypeScript 7.1` |
 
 ---
 
-## TypeScript 7.0 Update
+## TypeScript 7.1 Update
 
-TypeScript 7.0 is a major modernization of the TypeScript toolchain. This course updates the original beginner content to align with modern TypeScript learning and project usage.
+TypeScript 7.1 builds on the native architecture introduced in TypeScript 7.0 and adds a redesigned programmatic API. It is an incremental modernization of the TypeScript toolchain. This course updates the original beginner content to align with modern TypeScript learning and project usage.
 
 ### What changed in this course
 
-- Added **TypeScript 7.0** as the recommended compiler version.
+- Added **TypeScript 7.1** as the recommended compiler version.
 - Added a modern `tsconfig.json` baseline.
 - Added strict typing habits from the beginning.
 - Updated the learning path for frontend, React, API, dashboard, and AI workflow use cases.
@@ -41,7 +41,7 @@ TypeScript 7.0 is a major modernization of the TypeScript toolchain. This course
 
 ### Important ecosystem note
 
-TypeScript 7.0 is suitable for learning and many projects. Some tools that deeply embed the TypeScript compiler API may still need a TypeScript 6.x compatibility path until their ecosystem fully supports TypeScript 7.x.
+TypeScript 7.1 is suitable for learning and many projects. Some tools that deeply embed the TypeScript compiler API may still need a TypeScript 6.x compatibility path until their ecosystem fully supports TypeScript 7.x.
 
 ---
 
@@ -50,7 +50,7 @@ TypeScript 7.0 is suitable for learning and many projects. Some tools that deepl
 Install dependencies:
 
 ```bash
-npm install
+npm ci
 ```
 
 Check TypeScript version:
@@ -84,7 +84,7 @@ npm start
 | Tool | Purpose |
 |---|---|
 | Node.js LTS | JavaScript runtime and package management |
-| TypeScript 7.0+ | Type checking and compilation |
+| TypeScript 7.1+ | Type checking and compilation |
 | Visual Studio Code | Code editor with TypeScript support |
 | Vite | Modern frontend project tooling |
 | React | Component-based UI development |
@@ -98,7 +98,7 @@ npm start
 By the end of this course, learners should be able to:
 
 - explain what TypeScript is and why it matters;
-- set up a TypeScript 7.0 project;
+- set up a TypeScript 7.1 project;
 - configure `tsconfig.json` for strict learning practice;
 - use basic types correctly;
 - write typed functions with clear inputs and outputs;
@@ -167,7 +167,7 @@ src/
 
 | Module | Topic | Focus | Practice |
 |---:|---|---|---|
-| 1 | TypeScript 7.0 Introduction | Why TypeScript, setup, compiler, strict mode | Hello TypeScript |
+| 1 | TypeScript 7.1 Introduction | Why TypeScript, setup, compiler, strict mode | Hello TypeScript |
 | 2 | Variables and Basic Types | `string`, `number`, `boolean`, array, object | User profile |
 | 3 | Functions and Return Types | typed parameters, return values, default values | Payroll / score functions |
 | 4 | Objects, Interfaces, and Type Aliases | reusable data models | Employee / course models |
@@ -182,7 +182,9 @@ src/
 
 ---
 
-# Module 1: TypeScript 7.0 Introduction 🚀
+# Module 1: TypeScript 7.1 Introduction 🚀
+
+> **2026.12 review:** ตรวจ compiler ด้วย npx tsc --version; ใช้ ES2022 เพื่อไม่ผูก runtime กับ ES2026
 
 ## Learning Goal
 
@@ -191,7 +193,7 @@ Learners should understand that **TypeScript is JavaScript with type syntax**. T
 ## Key Concepts
 
 - TypeScript as a typed superset of JavaScript
-- TypeScript 7.0 project setup
+- TypeScript 7.1 project setup
 - `tsc` compiler
 - `.ts` files
 - strict typing habit
@@ -200,7 +202,7 @@ Learners should understand that **TypeScript is JavaScript with type syntax**. T
 
 ```ts
 const courseName: string = "TypeScript Course for Beginner"
-const courseVersion: string = "v2.0.0-ts7.0-2026.07.26"
+const courseVersion: string = "v2.2.0-ts7.1-2026.12.25"
 const totalHours: number = 24
 
 function getCourseIntro(name: string, version: string, hours: number): string {
@@ -222,6 +224,8 @@ Create `src/intro.ts` and define:
 ---
 
 # Module 2: Variables and Basic Types 🧩
+
+> **2026.12 review:** ใช้ inference กับ const และกำหนด type เมื่อเป็น public boundary; เปิด strict
 
 ## Learning Goal
 
@@ -273,6 +277,8 @@ Build a typed object called `employeeProfile` with:
 ---
 
 # Module 3: Functions and Return Types ⚙️
+
+> **2026.12 review:** ใช้ generic รักษาความสัมพันธ์ input/output; ตรวจผลด้วย type check
 
 ## Learning Goal
 
@@ -328,6 +334,8 @@ Create three typed functions:
 
 # Module 4: Objects, Interfaces, and Type Aliases 🧱
 
+> **2026.12 review:** ใช้ interface สำหรับ contract และ class เมื่อจำเป็น; เลี่ยงการ cast โดยไม่มี validation
+
 ## Learning Goal
 
 Learners should be able to model real data with reusable structures.
@@ -372,7 +380,7 @@ type Course = {
 const course: Course = {
   title: "TypeScript Basics",
   level: "beginner",
-  version: "v2.0.0-ts7.0-2026.07.26",
+  version: "v2.2.0-ts7.1-2026.12.25",
 }
 ```
 
@@ -388,6 +396,8 @@ Create reusable types for:
 ---
 
 # Module 5: Union Types, Optional Properties, and Narrowing 🔍
+
+> **2026.12 review:** ใช้ discriminated union และตรวจ undefined ภายใต้ noUncheckedIndexedAccess
 
 ## Learning Goal
 
@@ -450,6 +460,8 @@ Create a `findCourse()` function that accepts either:
 
 # Module 6: Arrays and Typed Data Processing 📚
 
+> **2026.12 review:** ใช้ readonly array ที่ boundary และตรวจ empty array ก่อนคำนวณ
+
 ## Learning Goal
 
 Learners should be able to store and transform multiple records safely.
@@ -499,6 +511,8 @@ Create a typed list of courses and produce:
 
 # Module 7: Modules and Project Structure 🗂️
 
+> **2026.12 review:** ใช้ .js extension ใน relative import ของ NodeNext แม้ source เป็น .ts
+
 ## Learning Goal
 
 Learners should be able to split code into files and reuse logic properly.
@@ -542,6 +556,8 @@ src/
 
 # Module 8: Async and API Integration 🌐
 
+> **2026.12 review:** ใช้ unknown กับ JSON และตรวจ schema ก่อนคืนข้อมูล; ทดสอบ HTTP error
+
 ## Learning Goal
 
 Learners should be able to call APIs and type the response data clearly.
@@ -570,8 +586,14 @@ async function getUser(userId: number): Promise<UserApiResponse> {
     throw new Error(`API request failed with status ${response.status}`)
   }
 
-  const data = (await response.json()) as UserApiResponse
-  return data
+  const data: unknown = await response.json()
+  if (typeof data !== "object" || data === null ||
+      !("id" in data) || typeof data.id !== "number" ||
+      !("name" in data) || typeof data.name !== "string" ||
+      !("email" in data) || typeof data.email !== "string") {
+    throw new Error("Invalid user payload")
+  }
+  return { id: data.id, name: data.name, email: data.email }
 }
 
 getUser(1)
@@ -591,6 +613,8 @@ Create a typed function called `getPost()` that returns:
 ---
 
 # Module 9: React with TypeScript ⚛️
+
+> **2026.12 review:** ใช้ React 19.3 function component และ typed props; ตัวอย่าง TSX อยู่ companion project
 
 ## Learning Goal
 
@@ -635,6 +659,8 @@ Create a `CourseCard` component with typed props:
 ---
 
 # Module 10: Forms and Event Handling 📝
+
+> **2026.12 review:** ใช้ ref ที่เริ่มจาก null และ event.currentTarget สำหรับ controlled input
 
 ## Learning Goal
 
@@ -689,6 +715,8 @@ Create a form for adding a course title and course level.
 ---
 
 # Module 11: AI-ready TypeScript 🤖
+
+> **2026.12 review:** AI ตัวอย่างเป็น mock หรือ provider contract เท่านั้น; ไม่ส่ง API key ไป browser
 
 ## Learning Goal
 
@@ -749,6 +777,8 @@ Design types for an AI lesson assistant:
 ---
 
 # Module 12: Mini Capstone Dashboard 📊
+
+> **2026.12 review:** รัน npm test เพื่อทดสอบ src/capstone.ts: validation, filter, summary; React UI อยู่ companion project
 
 ## Learning Goal
 
@@ -842,7 +872,7 @@ A clean TypeScript learning repo should show:
 
 ## References
 
-- [Announcing TypeScript 7.0 - Microsoft TypeScript Blog](https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/)
+- [Announcing TypeScript 7.1 - Microsoft TypeScript Blog](https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/)
 - [TypeScript Documentation](https://www.typescriptlang.org/docs/)
 - [GitHub Docs: Licensing a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
 
@@ -858,10 +888,19 @@ The content is free to use, copy, modify, and distribute under the license terms
 
 ## Final Summary
 
-This repository is now positioned as a modern **TypeScript 7.0 beginner course** that can be reused for:
+This repository is now positioned as a modern **TypeScript 7.1 beginner course** that can be reused for:
 
 - self-learning;
 - teaching and training;
 - GitHub portfolio development;
 - team onboarding;
 - frontend / React / API / AI workflow preparation.
+
+
+## Version audit — 2026-12-25
+
+- TypeScript 7.1.2: native compiler; ES2026 target/lib available, but ES2022 retained for runtime compatibility. The redesigned programmatic API is not a drop-in replacement for the older compiler API.
+- Node.js 24 LTS (24.15+); use the committed lockfile with npm ci.
+- [TypeScript 7.1 release notes](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/).
+
+React/API/AI tooling and TSX examples are the companion track in [TypeScript-for-React-API-AI](https://github.com/PhuminDecOKnoi/TypeScript-for-React-API-AI), not dependencies or scripts of this starter. Run `npm test` for the local capstone regression checks.

@@ -1,6 +1,6 @@
 const courseName: string = "TypeScript Course for Beginner"
-const courseVersion: string = "v2.0.0-ts7.0-2026.07.26"
-const recommendedTypeScript: string = "TypeScript 7.0+"
+const courseVersion: string = "v2.2.0-ts7.1-2026.12.25"
+const recommendedTypeScript: string = "TypeScript 7.1+"
 const totalHours: number = 24
 
 type CourseLevel = "beginner" | "intermediate" | "advanced"
@@ -28,3 +28,4 @@ function getCourseIntro(profile: CourseProfile): string {
 }
 
 console.log(getCourseIntro(courseProfile))
+

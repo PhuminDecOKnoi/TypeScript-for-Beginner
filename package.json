@@ -1,17 +1,18 @@
 {
   "name": "typescript-course-for-beginner",
-  "version": "2.0.0",
-  "description": "Beginner-friendly TypeScript course updated for TypeScript 7.0.",
+  "version": "2.2.0",
+  "description": "Beginner-friendly TypeScript course updated for TypeScript 7.1.",
   "type": "module",
   "private": false,
   "license": "MIT",
   "scripts": {
     "check": "tsc --noEmit",
     "build": "tsc -p tsconfig.json",
-    "start": "node dist/intro.js"
+    "start": "node dist/intro.js",
+    "test": "npm run build && node --test test/*.test.mjs"
   },
   "devDependencies": {
-    "typescript": "^7.0.0"
+    "typescript": "7.1.2"
   },
   "keywords": [
     "typescript",
@@ -23,5 +24,8 @@
     "ai-workflow",
     "course"
   ],
-  "author": "PhuminDecOKnoi"
+  "author": "PhuminDecOKnoi",
+  "engines": {
+    "node": "^24.15.0"
+  }
 }
